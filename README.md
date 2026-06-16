@@ -5,4 +5,3 @@ Nós, da equipe de desenvolvedores da plataforma CronoSESI, queremos que, com a 
 
 ##
 [Link para o protótipo](leandroimenes.my.canva.site)
-
